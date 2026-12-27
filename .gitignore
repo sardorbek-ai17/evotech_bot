@@ -1,0 +1,6 @@
+.env
+credentials.json
+*.db
+*.db-*
+__pycache__/
+.venv/
